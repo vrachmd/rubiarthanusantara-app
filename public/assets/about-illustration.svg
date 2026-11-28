@@ -1,0 +1,28 @@
+<svg viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>Tentang — workspace modern</title>
+  <desc>Ilustrasi meja kerja dengan monitor, laptop, dan tanaman</desc>
+  <rect width="500" height="400" rx="24" fill="#f8fafc"/>
+  <rect x="60" y="120" width="380" height="200" rx="16" fill="white" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="80" y="260" width="340" height="12" rx="4" fill="#e2e8f0"/>
+  <rect x="140" y="150" width="140" height="100" rx="8" fill="#0f172a"/>
+  <rect x="148" y="158" width="124" height="76" rx="4" fill="#1e293b"/>
+  <rect x="160" y="170" width="100" height="8" rx="2" fill="#2563eb" opacity="0.6"/>
+  <rect x="160" y="184" width="80" height="6" rx="2" fill="#64748b" opacity="0.4"/>
+  <rect x="160" y="196" width="90" height="6" rx="2" fill="#64748b" opacity="0.4"/>
+  <rect x="160" y="208" width="60" height="6" rx="2" fill="#64748b" opacity="0.4"/>
+  <rect x="196" y="250" width="28" height="12" rx="2" fill="#e2e8f0"/>
+  <rect x="155" y="266" width="110" height="8" rx="3" fill="#e2e8f0"/>
+  <rect x="320" y="180" width="80" height="55" rx="6" fill="#0f172a"/>
+  <rect x="326" y="186" width="68" height="40" rx="3" fill="#1e293b"/>
+  <rect x="334" y="194" width="52" height="6" rx="2" fill="#7c3aed" opacity="0.6"/>
+  <rect x="334" y="204" width="40" height="4" rx="1" fill="#64748b" opacity="0.4"/>
+  <rect x="334" y="212" width="45" height="4" rx="1" fill="#64748b" opacity="0.4"/>
+  <rect x="340" y="264" width="24" height="20" rx="4" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="90" y="240" width="30" height="24" rx="4" fill="#d1fae5"/>
+  <circle cx="105" cy="228" r="16" fill="#10b981"/>
+  <circle cx="96" cy="220" r="10" fill="#059669"/>
+  <circle cx="114" cy="222" r="12" fill="#10b981"/>
+  <circle cx="60" cy="80" r="20" fill="#dbeafe"/>
+  <circle cx="440" cy="100" r="16" fill="#ede9fe"/>
+  <rect x="380" y="60" width="40" height="40" rx="8" fill="#fef3c7" transform="rotate(15 400 80)"/>
+</svg>

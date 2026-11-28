@@ -1,0 +1,13 @@
+<svg viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>RUBI ARTHA NUSANTARA — horizontal</title>
+  <rect width="40" height="40" rx="10" fill="url(#logo-grad-h)"/>
+  <path d="M12 28V12h4.5l3.5 10 3.5-10H28v16h-3v-11l-3.5 10h-3L15 17v11h-3z" fill="white"/>
+  <text x="48" y="19" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#0f172a" letter-spacing="0.02em">RUBI ARTHA</text>
+  <text x="48" y="31" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="800" fill="#2563eb" letter-spacing="0.02em">NUSANTARA</text>
+  <defs>
+    <linearGradient id="logo-grad-h" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+</svg>
